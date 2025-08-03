@@ -1,0 +1,117 @@
+Loaded symmetry-adapted matrix: (133, 133)
+Loaded full matrix: (441, 441)
+
+============================================================
+CONSTRUCTING ADJACENCY MATRICES FROM HAMILTONIANS
+============================================================
+
+Processing symmetry Hamiltonian (133×133)...
+
+Symmetry Weighted Adjacency (A) Properties:
+  Shape: (133, 133)
+  Non-zero entries: 6064
+  Density: 0.3428
+  Symmetric: True
+  Max value: 1.925244
+  Min non-zero: 0.000571
+  Saved as h2o_symmetry_adjacency_weighted.npy and h2o_symmetry_adjacency_weighted.csv
+
+Symmetry Squared-Weight Adjacency Properties:
+  Shape: (133, 133)
+  Non-zero entries: 6064
+  Density: 0.3428
+  Symmetric: True
+  Max value: 3.706566
+  Min non-zero: 0.000000
+  Saved as h2o_symmetry_adjacency_squared.npy and h2o_symmetry_adjacency_squared.csv
+
+Symmetry Binary Adjacency Properties:
+  Shape: (133, 133)
+  Non-zero entries: 6064
+  Density: 0.3428
+  Symmetric: True
+  Max value: 1.000000
+  Min non-zero: 1.000000
+  Saved as h2o_symmetry_adjacency_binary.npy and h2o_symmetry_adjacency_binary.csv
+
+Symmetry Line Graph Adjacency (A_edge) Properties:
+  Shape: (3032, 3032)
+  Non-zero entries: 275536
+  Density: 0.0300
+  Symmetric: True
+  Max value: 1.000000
+  Min non-zero: 1.000000
+  Saved as h2o_symmetry_line_graph_adjacency.npy and h2o_symmetry_line_graph_adjacency.csv
+
+Symmetry Non-Backtracking Matrix (B) Properties:
+  Shape: (6064, 6064)
+  Non-zero entries: 275536
+  Density: 0.0075
+  Symmetric: False
+  Max value: 1.000000
+  Min non-zero: 1.000000
+  Saved as h2o_symmetry_non_backtracking.npy and h2o_symmetry_non_backtracking.csv
+  Line graph has 3032 nodes (edges in original)
+  Non-backtracking matrix represents 6064 directed edges
+
+Processing full Hamiltonian (441×441)...
+
+Full Weighted Adjacency (A) Properties:
+  Shape: (441, 441)
+  Non-zero entries: 18004
+  Density: 0.0926
+  Symmetric: True
+  Max value: 1.925244
+  Min non-zero: 0.000571
+  Saved as h2o_full_adjacency_weighted.npy and h2o_full_adjacency_weighted.csv
+
+Full Squared-Weight Adjacency Properties:
+  Shape: (441, 441)
+  Non-zero entries: 18004
+  Density: 0.0926
+  Symmetric: True
+  Max value: 3.706566
+  Min non-zero: 0.000000
+  Saved as h2o_full_adjacency_squared.npy and h2o_full_adjacency_squared.csv
+
+Full Binary Adjacency Properties:
+  Shape: (441, 441)
+  Non-zero entries: 18004
+  Density: 0.0926
+  Symmetric: True
+  Max value: 1.000000
+  Min non-zero: 1.000000
+  Saved as h2o_full_adjacency_binary.npy and h2o_full_adjacency_binary.csv
+
+Full Line Graph Adjacency (A_edge) Properties:
+  Shape: (9002, 9002)
+  Non-zero entries: 739360
+  Density: 0.0091
+  Symmetric: True
+  Max value: 1.000000
+  Min non-zero: 1.000000
+  Saved as h2o_full_line_graph_adjacency.npy and h2o_full_line_graph_adjacency.csv
+
+Full Non-Backtracking Matrix (B) Properties:
+  Shape: (18004, 18004)
+  Non-zero entries: 739360
+  Density: 0.0023
+  Symmetric: False
+  Max value: 1.000000
+  Min non-zero: 1.000000
+  Saved as h2o_full_non_backtracking.npy and h2o_full_non_backtracking.csv
+  Line graph has 9002 nodes (edges in original)
+  Non-backtracking matrix represents 18004 directed edges
+
+============================================================
+SUMMARY OF CONSTRUCTED MATRICES
+============================================================
+For each Hamiltonian H (n×n), we constructed:
+1. A_weighted (n×n) - adjacency with |H_ij| weights
+2. A_squared (n×n) - adjacency with |H_ij|² weights
+3. A_binary (n×n) - binary adjacency (0/1)
+4. A_edge (m×m) - line graph adjacency, m = number of edges
+5. B (2m×2m) - non-backtracking matrix
+
+All matrices saved in both .npy and .csv formats
+Your colleague can use these for graph-theoretic analysis!
